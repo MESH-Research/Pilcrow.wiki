@@ -6,11 +6,15 @@ This is a compiled list of hyperlinks to all documentation that relates to CCR a
 
 ## Viewing Restriction Types Key
 
-Any link title below with a number associated with it will denote the type of restriction in regards to its visibility/access.
+Any link title below with a number associated with it will denote the type of restriction in regards to its visibility/access. 
 
 1. Anyone in the Michigan State University Google group with this link
 2. Restricted to specified individuals
 3. Anyone with this link
+
+Link titles follow this format: 
+
+**Link Title [ Viewing Restriction Type ]**
 
 ---
 
