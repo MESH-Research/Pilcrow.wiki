@@ -12,9 +12,15 @@ Any link title below with a number associated with it will denote the type of re
 2. Restricted to specified individuals
 3. Anyone with this link
 
-Link titles follow this format: 
+---
 
-**Link Title [ Viewing Restriction Type ]**
+## Link Format
+
+**Description [Viewing Restriction Type]**
+
+Optional Description
+
+Hyperlink
 
 ---
 
