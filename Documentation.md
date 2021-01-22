@@ -4,7 +4,7 @@ This is a compiled list of hyperlinks to all documentation that relates to CCR a
 
 ---
 
-## Viewing Restriction Types Key
+## Key: Viewing Restriction Number Types
 
 Any link title below with a number associated with it will denote the type of restriction in regards to its visibility/access. 
 
@@ -16,7 +16,7 @@ Any link title below with a number associated with it will denote the type of re
 
 ## Link Format
 
-**Description [Viewing Restriction Type]**
+**Description [Viewing Restriction Number Type]**
 
 Optional Description
 
