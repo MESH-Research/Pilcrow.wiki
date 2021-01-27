@@ -8,8 +8,8 @@ This is a compiled list of hyperlinks to all documentation that relates to CCR a
 
 Any link title below with a number associated with it will denote the type of restriction in regards to its visibility/access. 
 
-1. Anyone in the Michigan State University Google group with this link
-2. Restricted to specified individuals
+1. Specified individuals only
+2. Anyone with this link in the Michigan State University Google group
 3. Anyone with this link
 
 ---
@@ -26,7 +26,7 @@ Hyperlink
 
 ## Links
 
-### Architecture Decisions [2]
+### Architecture Decisions [1]
 
 https://docs.google.com/document/d/15qTFcvSox0ZxL1gI1V98RxRcqIT2sAob17i7amd-42I
 
@@ -42,7 +42,7 @@ Brainstorming done during the CCR development team's planning meeting on Oct. 16
 
 https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
 
-### CCR Actions by Role [2]
+### CCR Actions by Role [1]
 
 <https://docs.google.com/spreadsheets/d/1j6TUtNlN_nM6TNpZtCOMCU8i7HJ8dVJCUI4RfcUkQuc>
 
@@ -52,36 +52,36 @@ Frameworks, tools, stack components and more that were considered and selected.
 
 https://lucid.app/lucidchart/87f9bc9c-ae61-47c7-9c1b-bec94e2cb04b/view?page=0_0#
 
-### Editorial Meeting Rolling Notes [1]
+### Editorial Meeting Rolling Notes [2]
 
 <https://docs.google.com/document/d/1rd81MjhbUH1B0czjI0BYxR0U04AOidJfsisbulJVj2Q>
 
-### User Profile Metadata [1]
+### User Profile Metadata [2]
 
 A document started to capture the fields desired for a user profile and how they get updated and whether or not they are required.
 
 <https://docs.google.com/spreadsheets/d/1-20-K7TNzajTfhNBRCEX0JM48yLXzshyL5OkFiD4coo>
 
-### Release Planning Rolling Meeting Notes [2]
+### Release Planning Rolling Meeting Notes [1]
 
 https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM
 
-### Sprint Schedule [1]
+### Sprint Schedule [2]
 
 <https://docs.google.com/spreadsheets/d/1wgG3N0pCbF6UrOTqT64RQQ71NODfSodRp01KBFvxkdw>
 
-### Sprint Retrospective Rolling Meeting Notes [2]
+### Sprint Retrospective Rolling Meeting Notes [1]
 
 <https://docs.google.com/document/d/1qV5gJu1IcTNh6YNIzt1ehjqplt5IZQ2nnX93bNC5kYU>
 
-### Sprint Review Rolling Meeting Notes [2]
+### Sprint Review Rolling Meeting Notes [1]
 
 https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM
 
-### Team Norms for CCR [2]
+### Team Norms for CCR [1]
 
 https://docs.google.com/document/d/1IWSLAN4jO81C8C8pCPU9af78RvL-LKrs6uaPx37ThgE
 
-### Team Norms Blank Template [2]
+### Team Norms Blank Template [1]
 
 https://docs.google.com/document/d/1GoZFV0PviyX2GIUEXyJ4GHNQknUyoESLG72BrfwxFDE
