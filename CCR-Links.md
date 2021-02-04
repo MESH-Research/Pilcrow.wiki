@@ -1,5 +1,3 @@
-# CCR Links
-
 This is a compiled list of hyperlinks to all documentation that relates to CCR and its development.
 
 ---
