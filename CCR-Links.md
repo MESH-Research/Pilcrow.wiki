@@ -1,4 +1,4 @@
-# CCR Documentation
+# CCR Links
 
 This is a compiled list of hyperlinks to all documentation that relates to CCR and its development.
 
@@ -45,6 +45,12 @@ https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
 ### CCR Actions by Role [1]
 
 <https://docs.google.com/spreadsheets/d/1j6TUtNlN_nM6TNpZtCOMCU8i7HJ8dVJCUI4RfcUkQuc>
+
+### Collaborative Community Review Documentation [3]
+
+Public documentation and user guide hosted on GitHub Pages
+
+https://mesh-research.github.io/CCR/
 
 ### Development Stack & Tool decisions [3]
 
