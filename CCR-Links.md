@@ -48,7 +48,7 @@ https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
 
 Public documentation and user guide hosted on GitHub Pages
 
-https://mesh-research.github.io/CCR/
+https://ccr.meshresearch.dev
 
 ### Development Stack & Tool decisions [3]
 
