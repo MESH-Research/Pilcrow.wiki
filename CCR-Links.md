@@ -46,9 +46,15 @@ https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
 
 ### Collaborative Community Review Documentation [3]
 
-Public documentation and user guide hosted on GitHub Pages
+Public documentation and user guide hosted on GitHub Pages built from the master branch
 
 https://ccr.meshresearch.dev
+
+### Collaborative Community Review Documentation (Development Branch) [3]
+
+Public documentation and user guide hosted on GitHub Pages built from the development branch
+
+https://development.ccr.meshresearch.dev
 
 ### Development Stack & Tool decisions [3]
 
