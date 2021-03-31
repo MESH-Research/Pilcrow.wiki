@@ -14,11 +14,13 @@ Any link title below with a number associated with it will denote the type of re
 
 ## Link Format
 
+```
 ### Description [Viewing Restriction Number Type]
 
 Optional Description
 
-Hyperlink
+<Hyperlink>
+```
 
 ---
 
@@ -26,19 +28,19 @@ Hyperlink
 
 ### Architecture Decisions [1]
 
-https://docs.google.com/document/d/15qTFcvSox0ZxL1gI1V98RxRcqIT2sAob17i7amd-42I
+<https://docs.google.com/document/d/15qTFcvSox0ZxL1gI1V98RxRcqIT2sAob17i7amd-42I>
 
 ### Authentication and Navigation Diagram [3]
 
 A diagram created in September 2020 of authentication flow and navigating between pages on CCR.
 
-https://excalidraw.com/#json=5732863399952384,NXIBhcTyuq0uk1HiYBhlxw
+<https://excalidraw.com/#json=5732863399952384,NXIBhcTyuq0uk1HiYBhlxw>
 
 ### Backlog Brainstorming [3]
 
 Brainstorming done during the CCR development team's planning meeting on Oct. 16, 2020. This can be used for the creation of future tickets.
 
-https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
+<https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU>
 
 ### CCR Actions by Role [1]
 
@@ -48,25 +50,25 @@ https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
 
 Slideshow of expected feature releases between Fall 2020 and Sprint 2022
 
-<https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.gc07565e4c3_0_683>
+<https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.p>
 
 ### Collaborative Community Review Documentation [3]
 
 Public documentation and user guide hosted on GitHub Pages built from the master branch
 
-https://ccr.meshresearch.dev
+<https://ccr.meshresearch.dev>
 
 ### Collaborative Community Review Documentation (Development Branch) [3]
 
 Public documentation and user guide hosted on GitHub Pages built from the development branch
 
-https://development.ccr.meshresearch.dev
+<https://development.ccr.meshresearch.dev>
 
 ### Development Stack & Tool decisions [3]
 
 Frameworks, tools, stack components and more that were considered and selected.
 
-https://lucid.app/lucidchart/87f9bc9c-ae61-47c7-9c1b-bec94e2cb04b/view?page=0_0#
+<https://lucid.app/lucidchart/87f9bc9c-ae61-47c7-9c1b-bec94e2cb04b/view?page=0_0#>
 
 ### Editorial Meeting Rolling Notes [2]
 
@@ -92,12 +94,12 @@ https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM
 
 ### Sprint Review Rolling Meeting Notes [1]
 
-https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM
+<https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM>
 
 ### Team Norms for CCR [1]
 
-https://docs.google.com/document/d/1IWSLAN4jO81C8C8pCPU9af78RvL-LKrs6uaPx37ThgE
+<https://docs.google.com/document/d/1IWSLAN4jO81C8C8pCPU9af78RvL-LKrs6uaPx37ThgE>
 
 ### Team Norms Blank Template [1]
 
-https://docs.google.com/document/d/1GoZFV0PviyX2GIUEXyJ4GHNQknUyoESLG72BrfwxFDE
+<https://docs.google.com/document/d/1GoZFV0PviyX2GIUEXyJ4GHNQknUyoESLG72BrfwxFDE>
