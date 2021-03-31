@@ -15,7 +15,7 @@ Any link title below with a number associated with it will denote the type of re
 ## Link Format
 
 ```
-### Description [Viewing Restriction Number Type]
+### Title [Viewing Restriction Number Type]
 
 Optional Description
 
