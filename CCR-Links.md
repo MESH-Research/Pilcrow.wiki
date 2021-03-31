@@ -14,7 +14,7 @@ Any link title below with a number associated with it will denote the type of re
 
 ## Link Format
 
-**Description [Viewing Restriction Number Type]**
+### Description [Viewing Restriction Number Type]
 
 Optional Description
 
@@ -43,6 +43,12 @@ https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU
 ### CCR Actions by Role [1]
 
 <https://docs.google.com/spreadsheets/d/1j6TUtNlN_nM6TNpZtCOMCU8i7HJ8dVJCUI4RfcUkQuc>
+
+### CCR Timeline [1]
+
+Slideshow of expected feature releases between Fall 2020 and Sprint 2022
+
+<https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.gc07565e4c3_0_683>
 
 ### Collaborative Community Review Documentation [3]
 
