@@ -103,3 +103,7 @@ https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM
 ### Team Norms Blank Template [1]
 
 <https://docs.google.com/document/d/1GoZFV0PviyX2GIUEXyJ4GHNQknUyoESLG72BrfwxFDE>
+
+### User Details Page Content [1]
+
+<https://docs.google.com/document/d/10TzFrmCTwPtR_BtrYtR8o-UqOAHQeH_kSpS4HExwgYk/edit#>
