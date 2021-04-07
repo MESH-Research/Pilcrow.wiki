@@ -26,6 +26,12 @@ Optional Description
 
 ## Links
 
+### Anticipated Content Export Workflows [3]
+
+A diagram detailing the expected export directions between CCR and other applications.
+
+<https://drive.google.com/file/d/1JvNYVNUxmj14XneRlwzatoQz7ilFDePM/view>
+
 ### Architecture Decisions [1]
 
 <https://docs.google.com/document/d/15qTFcvSox0ZxL1gI1V98RxRcqIT2sAob17i7amd-42I>
