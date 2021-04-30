@@ -82,7 +82,7 @@ Frameworks, tools, stack components and more that were considered and selected.
 
 ### May 3rd, 2021 CCR / PPJ Editorial Team Slideshow [2]
 
-https://docs.google.com/presentation/d/1puinWXrDOqmgVZwxFBC4ioVoCJ_ECOpWdK5SqyF2vF0/edit#slide=id.p
+<https://docs.google.com/presentation/d/1puinWXrDOqmgVZwxFBC4ioVoCJ_ECOpWdK5SqyF2vF0/edit#slide=id.p>
 
 ### User Profile Metadata [2]
 
@@ -92,7 +92,7 @@ A document started to capture the fields desired for a user profile and how they
 
 ### Release Planning Rolling Meeting Notes [1]
 
-https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM
+<https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM>
 
 ### Sprint Schedule [2]
 
