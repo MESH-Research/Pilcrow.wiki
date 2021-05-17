@@ -52,6 +52,10 @@ Brainstorming done during the CCR development team's planning meeting on Oct. 16
 
 <https://docs.google.com/spreadsheets/d/1j6TUtNlN_nM6TNpZtCOMCU8i7HJ8dVJCUI4RfcUkQuc>
 
+### CCR-Definition of Done [2]
+
+<https://docs.google.com/document/d/1NKolAY8ZVYZ2mkL3C3vffiQubV5b3O0iHrNMWSQt9Dk/>
+
 ### CCR Timeline [1]
 
 Slideshow of expected feature releases between Fall 2020 and Sprint 2022
@@ -69,6 +73,10 @@ Public documentation and user guide hosted on GitHub Pages built from the master
 Public documentation and user guide hosted on GitHub Pages built from the development branch
 
 <https://development.ccr.meshresearch.dev>
+
+### Definition of Done [1]
+
+<https://docs.google.com/document/d/1TFzs5En00DrIDzGEZa-LoQ_Xb0DytXMP8cGddXYx8IQ>
 
 ### Development Stack & Tool decisions [3]
 
