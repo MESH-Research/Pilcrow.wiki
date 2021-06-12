@@ -90,13 +90,13 @@ Frameworks, tools, stack components and more that were considered and selected.
 
 ### May 3rd, 2021 CCR / PPJ Editorial Team Slideshow [2]
 
+Accomplishments for the Spring 2021 release and planned work for the Fall 2021 release
+
 <https://docs.google.com/presentation/d/1puinWXrDOqmgVZwxFBC4ioVoCJ_ECOpWdK5SqyF2vF0/edit#slide=id.p>
 
-### User Profile Metadata [2]
+### Notifications [1]
 
-A document started to capture the fields desired for a user profile and how they get updated and whether or not they are required.
-
-<https://docs.google.com/spreadsheets/d/1-20-K7TNzajTfhNBRCEX0JM48yLXzshyL5OkFiD4coo>
+<https://docs.google.com/document/d/1i6QhM09vSOmJBaT2T2sHlROPRysDoEqxZGhZE5XobEA/edit>
 
 ### Release Planning Rolling Meeting Notes [1]
 
@@ -125,3 +125,10 @@ A document started to capture the fields desired for a user profile and how they
 ### User Details Page Content [1]
 
 <https://docs.google.com/document/d/10TzFrmCTwPtR_BtrYtR8o-UqOAHQeH_kSpS4HExwgYk/edit#>
+
+### User Profile Metadata [2]
+
+A document started to capture the fields desired for a user profile and how they get updated and whether or not they are required.
+
+<https://docs.google.com/spreadsheets/d/1-20-K7TNzajTfhNBRCEX0JM48yLXzshyL5OkFiD4coo>
+
