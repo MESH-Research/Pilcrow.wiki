@@ -116,6 +116,12 @@ Accomplishments for the Spring 2021 release and planned work for the Fall 2021 r
 
 <https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM>
 
+### Submissions - July 6th, 2021 [1]
+
+Slideshow presentation for the Editorial meeting on July 6th, 2021
+
+<https://docs.google.com/presentation/d/1svANbP7POdiPraK7Ih37itM_rlRZpvbrPvUBGwJao1k/edit#slide=id.ge18165bb40_0_5>
+
 ### Team Norms for CCR [1]
 
 <https://docs.google.com/document/d/1IWSLAN4jO81C8C8pCPU9af78RvL-LKrs6uaPx37ThgE>
