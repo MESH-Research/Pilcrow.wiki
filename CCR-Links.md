@@ -58,9 +58,9 @@ Brainstorming done during the CCR development team's planning meeting on Oct. 16
 
 <https://docs.google.com/document/d/1NKolAY8ZVYZ2mkL3C3vffiQubV5b3O0iHrNMWSQt9Dk/>
 
-### CCR Timeline [1]
+### CCR Timeline March 1st, 2021[1]
 
-Slideshow of expected feature releases between Fall 2020 and Sprint 2022
+Slideshow of expected feature releases between Fall 2020 and Spring 2022 for the meeting with the PPJ Editorial team on March 1st, 2021
 
 <https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.p>
 
