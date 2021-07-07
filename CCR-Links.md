@@ -86,10 +86,6 @@ Frameworks, tools, stack components and more that were considered and selected.
 
 <https://lucid.app/lucidchart/87f9bc9c-ae61-47c7-9c1b-bec94e2cb04b/view?page=0_0#>
 
-### Editorial Meeting Rolling Notes [2]
-
-<https://docs.google.com/document/d/1rd81MjhbUH1B0czjI0BYxR0U04AOidJfsisbulJVj2Q>
-
 ### May 3rd, 2021 CCR / PPJ Editorial Team Slideshow [2]
 
 Accomplishments for the Spring 2021 release and planned work for the Fall 2021 release
@@ -99,6 +95,10 @@ Accomplishments for the Spring 2021 release and planned work for the Fall 2021 r
 ### Notifications [1]
 
 <https://docs.google.com/document/d/1i6QhM09vSOmJBaT2T2sHlROPRysDoEqxZGhZE5XobEA/edit>
+
+### PPJ Editorial Meeting Rolling Notes [2]
+
+<https://docs.google.com/document/d/1rd81MjhbUH1B0czjI0BYxR0U04AOidJfsisbulJVj2Q>
 
 ### Release Planning Rolling Meeting Notes [1]
 
@@ -118,7 +118,7 @@ Accomplishments for the Spring 2021 release and planned work for the Fall 2021 r
 
 ### Submissions - July 6th, 2021 [1]
 
-Slideshow presentation for the Editorial meeting on July 6th, 2021
+Slideshow presentation about Submissions for the PPJ Editorial meeting on July 6th, 2021
 
 <https://docs.google.com/presentation/d/1svANbP7POdiPraK7Ih37itM_rlRZpvbrPvUBGwJao1k/edit#slide=id.ge18165bb40_0_5>
 
