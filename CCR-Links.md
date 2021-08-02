@@ -14,7 +14,11 @@ Any link title below with a number associated with it will denote the type of re
 
 ---
 
-## Link Format
+## Adding a Link
+
+Adding a new link to this Wiki document is as simple as editing this page and inserting text using the Link Template Format described below.
+
+### Link Template Format
 
 ```
 ### Title [Viewing Restriction Number Type]
