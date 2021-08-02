@@ -92,6 +92,12 @@ Accomplishments for the Spring 2021 release and planned work for the Fall 2021 r
 
 <https://docs.google.com/presentation/d/1puinWXrDOqmgVZwxFBC4ioVoCJ_ECOpWdK5SqyF2vF0/edit#slide=id.p>
 
+### MPDx Data Exchanges
+
+A document created in June 2021 that details the planned exchanges of data between systems within the Michigan Digital Publishing Exchange (MDPx).
+
+<https://docs.google.com/document/d/1WCJof87pr1ZIYVWbM9dCcdaa18isR38TBVxVojQCJTA>
+
 ### Notifications [1]
 
 <https://docs.google.com/document/d/1i6QhM09vSOmJBaT2T2sHlROPRysDoEqxZGhZE5XobEA/edit>
