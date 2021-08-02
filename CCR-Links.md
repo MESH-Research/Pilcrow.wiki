@@ -30,7 +30,7 @@ Optional Description
 
 ### Anticipated Content Export Workflows [3]
 
-A diagram created April 6th, 2021 detailing the expected export directions between CCR and other applications.
+A diagram created April 6th, 2021 detailing the expected export directions between CCR and other applications involved with the Michigan Digital Publishing Exchange (MDPx).
 
 <https://drive.google.com/file/d/1JvNYVNUxmj14XneRlwzatoQz7ilFDePM/view>
 
