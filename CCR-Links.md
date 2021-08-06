@@ -2,18 +2,6 @@ This is a compiled list of hyperlinks to all documentation that relates to CCR a
 
 ---
 
-## Viewing Restriction Number Types
-
-Any link title below with a number associated with it will denote the type of restriction in regards to its visibility/access. 
-
-### Key
-
-1. Specified individuals only
-2. Anyone with this link in the Michigan State University Google group
-3. Anyone with this link
-
----
-
 ## Adding a Link
 
 Adding a new link to this Wiki document is as simple as editing this page (by clicking the Edit button in the upper-right of this page) and inserting text using the **Link Template Format** described below. Be sure to insert a link among the other links alphabetically by Title. 
@@ -27,6 +15,18 @@ Optional Description
 
 <Hyperlink>
 ```
+
+---
+
+## Viewing Restriction Number Types
+
+Any link title below with a number associated with it will denote the type of restriction in regards to its visibility/access. 
+
+### Key
+
+1. Specified individuals only
+2. Anyone with this link in the Michigan State University Google group
+3. Anyone with this link
 
 ---
 
