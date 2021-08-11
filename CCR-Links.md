@@ -4,7 +4,7 @@ This is a compiled list of hyperlinks to all documentation that relates to CCR a
 
 ## Adding a Link
 
-Adding a new link to this Wiki document is as simple as editing this page (by clicking the Edit button in the upper-right of this page) and inserting text among the Links below section using the **Link Template Format**. Be sure to insert a link among the other links alphabetically by Title. 
+Adding a new link to this Wiki document is as simple as editing this page (by clicking the Edit button in the upper-right of this page) and inserting text among the Links section below using the **Link Template Format**. Be sure to insert a link among the other links alphabetically by Title. 
 
 ### Link Template Format
 
