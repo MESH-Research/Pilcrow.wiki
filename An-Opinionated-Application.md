@@ -6,7 +6,7 @@ We want the application to be accessible to anyone and everyone. We test all cod
 
 Similarly, we also share the value with the Public Philosophy Journal that we want the terminology used in the application to be as easy to understand as possible, eliminating technical jargon whenever possible.
 
-##Moderate Flexibility
+## Moderate Flexibility
 While there will be some areas of the application where we'll build in flexibility, such as drafting email templates or implementing publication-specific submission requirements, there will also be areas where we'll limit the flexibility in honor of our opinions and values.
 
 ## Usable
