@@ -130,6 +130,12 @@ A document created in June 2021 that details the planned exchanges of data betwe
 
 <https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM>
 
+### Style Guide Wiki Page [3]
+
+A page capturing decisions made about the editorial and interface standards to be used in CCR. 
+
+<https://github.com/MESH-Research/CCR/wiki/Style-Guide---in-the-making>
+
 ### Submissions - July 6th, 2021 [1]
 
 Slideshow presentation about Submissions for the PPJ Editorial meeting on July 6th, 2021
