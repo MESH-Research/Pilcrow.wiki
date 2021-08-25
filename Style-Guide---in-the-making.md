@@ -1,5 +1,5 @@
 # Style Guide
-This is an area where we are capturing decisions made for the CCR interface to enable consistency of look and to save time from revisiting the same questions. There may be another style guide created to act as a code repository for certain items, such as buttons.
+This is an area where we are capturing decisions made for the CCR interface to enable consistency of look and to save time from revisiting the same questions. It is being built as we go and is a work in progress. There may be another style guide created to act as a code repository for certain items, such as buttons.
 
 ## Interface Items
 ### Buttons
