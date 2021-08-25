@@ -6,5 +6,9 @@ This is an area where we are capturing decisions made for the CCR interface to e
 * Text in a button will be CamelCase
 ### Color
 * All colors will pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level
+### Dropdown Menus
 ### Font
+### Search Fields
+### Tables
+* There will be a thin line outlining all rows within a table
 ## Terminology
