@@ -1,5 +1,5 @@
 # Our Opinions
-In building the Collaborative Community Review Application, there are certain opinions held by the development team that guided us as we created the application. This page is meant to document those opinions.
+In building the Collaborative Community Review Application, there are certain opinions held by the development team that guided us as we created the application. This page is meant to document those opinions. This is a living document and will continue to be expanded as more opinions are realized.
 
 ## Accessible
 We want the application to be accessible to anyone and everyone. We test all code, pages, and elements working to make it so that they pass WCAG 2.0 AA standards or higher. All deployed code has gone through accessibility testing.
