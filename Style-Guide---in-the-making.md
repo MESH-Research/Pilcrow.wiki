@@ -3,7 +3,7 @@ This is an area where we are capturing decisions made for the CCR interface to e
 
 ## Interface Items
 ### Buttons
-* Text in a button will be CamelCase
+* Text in a button will not be all caps, because the screen reader will read out each letter like an abbreviation. Instead, we'll use Title Case.
 ### Color
 * All colors will pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level
 ### Dropdown Menus
