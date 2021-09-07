@@ -144,6 +144,12 @@ Slideshow presentation about Submissions for the PPJ Editorial meeting on July 6
 
 <https://docs.google.com/presentation/d/1svANbP7POdiPraK7Ih37itM_rlRZpvbrPvUBGwJao1k/edit#slide=id.ge18165bb40_0_5>
 
+### Submission Form Homework for PPJ - August 2nd, 2021 [3]
+
+A review of the criteria on the existing PPJ form for submissions. The criteria are separated into sections (unresolved, resolved) based on their status of implementation as of August 2nd, 2021.
+
+<https://docs.google.com/document/d/125AKUqV7yRHl9PdPriK-v75S2QN4bkT9fAXqTid7fVM/edit>
+
 ### Team Norms for CCR [1]
 
 <https://docs.google.com/document/d/1IWSLAN4jO81C8C8pCPU9af78RvL-LKrs6uaPx37ThgE>
