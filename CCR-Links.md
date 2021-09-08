@@ -108,7 +108,9 @@ A document created in June 2021 that details the planned exchanges of data betwe
 
 <https://docs.google.com/document/d/1i6QhM09vSOmJBaT2T2sHlROPRysDoEqxZGhZE5XobEA/edit>
 
-### Opinions [3] - A page in this wiki that documents CCR's opinions driving the development of the application
+### Opinions [3]
+
+A page in this wiki that documents CCR's opinions driving the development of the application
 
 <https://github.com/MESH-Research/CCR/wiki/An-Opinionated-Application>
 
