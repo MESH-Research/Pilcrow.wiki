@@ -82,6 +82,12 @@ Public documentation and user guide hosted on GitHub Pages built from the develo
 
 <https://development.ccr.meshresearch.dev>
 
+### Creating and Inviting CCR Users [1]
+
+Created October 8th, 2021
+
+<https://docs.google.com/spreadsheets/d/1gEIiWVXe08YBFfbPztHoGTiDHZo0bAhN_X6nT__AD6Y/edit#gid=0>
+
 ### Definition of Done [1]
 
 <https://docs.google.com/document/d/1TFzs5En00DrIDzGEZa-LoQ_Xb0DytXMP8cGddXYx8IQ>
