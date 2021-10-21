@@ -34,6 +34,12 @@ Any link title below with a number associated with it will denote the type of re
 
 ## Links
 
+### Allowance of Actions in CCR by Role [1]
+
+Created October 8th, 2021
+
+<https://docs.google.com/spreadsheets/d/1gEIiWVXe08YBFfbPztHoGTiDHZo0bAhN_X6nT__AD6Y/edit#gid=0>
+
 ### Anticipated Content Export Workflows [3]
 
 A diagram created April 6th, 2021 detailing the expected export directions between CCR and other applications involved with the Michigan Digital Publishing Exchange (MDPx).
@@ -81,12 +87,6 @@ Public documentation and user guide hosted on GitHub Pages built from the master
 Public documentation and user guide hosted on GitHub Pages built from the development branch
 
 <https://development.ccr.meshresearch.dev>
-
-### Creating and Inviting CCR Users [1]
-
-Created October 8th, 2021
-
-<https://docs.google.com/spreadsheets/d/1gEIiWVXe08YBFfbPztHoGTiDHZo0bAhN_X6nT__AD6Y/edit#gid=0>
 
 ### Definition of Done [1]
 
