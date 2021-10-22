@@ -11,11 +11,7 @@ This is an area where we are capturing decisions made for the CCR interface to e
 ### Search Fields
 ### User Lists
 * List items will have a thin border without any rounded corners.
-* CSS for the border.
-```
-border: 1px solid rgba(0, 0, 0, 0.12)
-```
-* Example code to generate a user list.
+* Example code to generate a user list:
 ```
 <user-list
   ref="list_assigned_reviewers"
@@ -33,6 +29,8 @@ border: 1px solid rgba(0, 0, 0, 0.12)
   @actionClick="handleReviewClick"
 />
 ```
+* Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
+
 * User information is positioned to the right in the list item.
 * When the list contains icons they are positioned to the left in the list item.
 
