@@ -15,7 +15,7 @@ This is an area where we are capturing decisions made for the CCR interface to e
 ```
 border: 1px solid rgba(0, 0, 0, 0.12)
 ```
-* Use the following code to create a list item.
+* Example code to generate a user list.
 ```
 <user-list
   ref="list_assigned_reviewers"
