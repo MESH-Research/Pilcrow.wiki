@@ -14,19 +14,19 @@ This is an area where we are capturing decisions made for the CCR interface to e
 * Example code to generate a user list:
 ```
 <user-list
-  ref="list_assigned_reviewers"
-  data-cy="list_assigned_reviewers"
-  :users="reviewers"
+  ref="reference-for-jest-attributes"
+  data-cy="reference-for-cypress-attributes"
+  :users="array-of-users"
   :actions="[
     {
-      ariaLabel: 'Unassign',
-      icon: 'person_remove',
-      action: 'unassignReviewer',
-      help: 'Remove Reviewer',
-      cyAttr: 'button_unassign_reviewer',
+      ariaLabel: 'value-for-aria-label',
+      icon: 'name-of-qicon',
+      action: 'reference-for-action',
+      help: 'help-text',
+      cyAttr: 'reference-for-list-item-cypress-attributes',
     },
   ]"
-  @actionClick="handleReviewClick"
+  @actionClick="reference-to-function-name"
 />
 ```
 * Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
