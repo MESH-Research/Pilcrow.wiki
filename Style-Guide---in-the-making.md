@@ -9,6 +9,33 @@ This is an area where we are capturing decisions made for the CCR interface to e
 ### Dropdown Menus
 ### Font
 ### Search Fields
+### User Lists
+* List items will have a thin border without any rounded corners.
+* CSS for the border.
+```
+border: 1px solid rgba(0, 0, 0, 0.12)
+```
+* Use the following code to create a list item.
+```
+<user-list
+  ref="list_assigned_reviewers"
+  data-cy="list_assigned_reviewers"
+  :users="reviewers"
+  :actions="[
+    {
+      ariaLabel: 'Unassign',
+      icon: 'person_remove',
+      action: 'unassignReviewer',
+      help: 'Remove Reviewer',
+      cyAttr: 'button_unassign_reviewer',
+    },
+  ]"
+  @actionClick="handleReviewClick"
+/>
+```
+* User information is positioned to the right in the list item.
+* When the list contains icons they are positioned to the left in the list item.
+
 ### Tables
 * There will be a thin line outlining all rows within a table
 ## Terminology
