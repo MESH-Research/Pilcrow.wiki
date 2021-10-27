@@ -29,10 +29,14 @@ This is an area where we are capturing decisions made for the CCR interface to e
   @actionClick="reference-to-function-name"
 />
 ```
+* Example user list component.
+
+![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/user-list.png)
 * Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
 
 * User information is positioned to the right in the list item.
 * When the list contains icons they are positioned to the left in the list item.
+
 
 ### Tables
 * There will be a thin line outlining all rows within a table
