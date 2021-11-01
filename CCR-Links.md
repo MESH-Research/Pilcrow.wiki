@@ -34,7 +34,7 @@ Any link title below with a number associated with it will denote the type of re
 
 ## Links
 
-### Allowance of Actions in CCR by Role [1]
+### Allowance of Actions in CCR by Role [2]
 
 Created October 8th, 2021
 
@@ -69,6 +69,12 @@ Brainstorming done during the CCR development team's planning meeting on Oct. 16
 ### CCR-Definition of Done [2]
 
 <https://docs.google.com/document/d/1NKolAY8ZVYZ2mkL3C3vffiQubV5b3O0iHrNMWSQt9Dk/>
+
+### CCR Notifications Map
+
+Created June 7th, 2021
+
+<https://docs.google.com/spreadsheets/d/1TLwnFgY18195whgm-ylFc0Z5UCIG6adPNy5tJIOnbhc/edit#gid=0>
 
 ### CCR Timeline March 1st, 2021[1]
 
