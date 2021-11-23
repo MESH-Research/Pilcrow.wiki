@@ -82,6 +82,12 @@ Slideshow of expected feature releases between Fall 2020 and Spring 2022 for the
 
 <https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.p>
 
+### CCR Timeline December, 6th 2021[1]
+
+Slideshow of expected feature releases between Summer 2021 and Spring 2022 for the meeting with the PPJ Editorial team on December 6th, 2021
+
+<https://docs.google.com/presentation/d/1ovMD-brPlmmUAq8T-ycsMOTpSnGNag6tAlfhB_7RGPo/edit#slide=id.p>
+
 ### Collaborative Community Review Documentation [3]
 
 Public documentation and user guide hosted on GitHub Pages built from the master branch
