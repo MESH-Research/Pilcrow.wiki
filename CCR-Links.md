@@ -78,7 +78,7 @@ Created June 7th, 2021
 
 ### CCR Timeline January 2022 [1]
 
-Slideshow of expected feature releases between Summer 2021 and Spring 2022 for the meeting with the PPJ Editorial team on December 6th, 2021
+Slideshow of expected feature releases between Summer 2021 and Spring 2022 for the meeting with the PPJ Editorial team in January 2022
 
 <https://docs.google.com/presentation/d/1ovMD-brPlmmUAq8T-ycsMOTpSnGNag6tAlfhB_7RGPo/edit#slide=id.p>
 
