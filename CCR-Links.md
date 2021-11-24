@@ -82,7 +82,7 @@ Slideshow of expected feature releases between Summer 2021 and Spring 2022 for t
 
 <https://docs.google.com/presentation/d/1ovMD-brPlmmUAq8T-ycsMOTpSnGNag6tAlfhB_7RGPo/edit#slide=id.p>
 
-### CCR Timeline March 1st, 2021 [1]
+### CCR Timeline March 1st, 2021 [2]
 
 Slideshow of expected feature releases between Fall 2020 and Spring 2022 for the meeting with the PPJ Editorial team on March 1st, 2021
 
