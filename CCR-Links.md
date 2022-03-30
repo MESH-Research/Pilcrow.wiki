@@ -144,6 +144,10 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 <https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM>
 
+### Sprint Planning [1]
+
+<https://docs.google.com/document/d/18glZbBlJKMRUuu9Xoxnl6YeCmdWazFxwk0iw_SaJoUc/>
+
 ### Sprint Schedule [2]
 
 <https://docs.google.com/spreadsheets/d/1wgG3N0pCbF6UrOTqT64RQQ71NODfSodRp01KBFvxkdw>
