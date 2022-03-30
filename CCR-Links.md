@@ -110,6 +110,10 @@ Frameworks, tools, stack components and more that were considered and selected.
 
 <https://lucid.app/lucidchart/87f9bc9c-ae61-47c7-9c1b-bec94e2cb04b/view?page=0_0#>
 
+### Effort Report [1]
+
+<https://docs.google.com/document/d/1cg2sZubsEt0JGS3R6DlmM163wccZu7yQAYCtDBMxHAM/edit>
+
 ### May 3rd, 2021 CCR / PPJ Editorial Team Slideshow [2]
 
 Accomplishments for the Spring 2021 release and planned work for the Fall 2021 release
