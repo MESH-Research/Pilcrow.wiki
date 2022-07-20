@@ -94,12 +94,6 @@ Public documentation and user guide hosted on GitHub Pages built from the master
 
 <https://ccr.meshresearch.dev>
 
-### Collaborative Community Review Documentation (Development Branch) [3]
-
-Public documentation and user guide hosted on GitHub Pages built from the development branch
-
-<https://development.ccr.meshresearch.dev>
-
 ### Definition of Done [1]
 
 <https://docs.google.com/document/d/1TFzs5En00DrIDzGEZa-LoQ_Xb0DytXMP8cGddXYx8IQ>
