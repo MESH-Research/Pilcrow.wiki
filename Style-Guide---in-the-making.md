@@ -6,6 +6,16 @@ This is an area where we are capturing decisions made for the CCR interface to e
 * Text in a button will not be all caps, because the screen reader will read out each letter like an abbreviation. Instead, we'll use Title Case.
 ### Color
 * All colors will pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level
+- #2f5496
+- #2ea3f2
+- #77beed
+- #520bbd
+- #537b3d
+- #525252
+- #ad347c
+- #ccd3e0
+- #ffffff
+- #000000
 ### Dropdown Menus
 ### Font
 ### Search Fields
