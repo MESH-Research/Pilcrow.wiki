@@ -7,7 +7,7 @@ This is an area where we are capturing decisions made for the CCR interface to e
 ### Color
 * All colors will pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level
 
-Color Palette Hex Codes
+Color Palette Hex Codes:
 - #2f5496
 - #2ea3f2
 - #77beed
