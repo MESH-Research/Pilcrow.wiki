@@ -14,7 +14,7 @@ Color Palette Hex Codes:
 - #77beed active
 - #520bbd accent
 - #537b3d positive
-- #525252 btn-grey
+- #525252 dark-grey
 - #ad347c negative
 - #ccd3e0 light-grey
 - #C9E5F8 blu-highlight
