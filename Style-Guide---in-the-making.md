@@ -16,6 +16,7 @@ Color Palette Hex Codes:
 - #537b3d positive
 - #525252 dark-grey
 - #ad347c negative
+- #F3F4F7 su-light-grey
 - #ccd3e0 light-grey
 - #C9E5F8 blu-highlight
 - #F8DB8Bhighlight
