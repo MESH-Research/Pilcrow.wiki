@@ -18,7 +18,7 @@ Color Palette Hex Codes:
 - #ad347c negative
 - #ccd3e0 light-grey
 - #C9E5F8 blu-highlight
-- #F7DE9B highlight
+- #F8DB8Bhighlight
 - #ffffff white
 - #000000 black
 ### Dropdown Menus
