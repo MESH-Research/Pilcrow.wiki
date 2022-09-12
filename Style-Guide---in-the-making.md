@@ -37,7 +37,9 @@ Color Palette Accessibility Guide:
 ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#C9E5F8-Guide.png)
 
 ### Dropdown Menus
-### Font
+### Fonts
+Sans-Serif: Atkinson Hyperlegible 
+Serif: Georgia
 ### Search Fields
 ### User Lists
 * List items will have a thin border without any rounded corners.
