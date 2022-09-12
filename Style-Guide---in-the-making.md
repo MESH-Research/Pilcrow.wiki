@@ -38,8 +38,8 @@ Color Palette Accessibility Guide:
 
 ### Dropdown Menus
 ### Fonts
-Sans-Serif: Atkinson Hyperlegible 
-Serif: Georgia
+- Sans-Serif: Atkinson Hyperlegible 
+- Serif: Georgia
 ### Search Fields
 ### User Lists
 * List items will have a thin border without any rounded corners.
