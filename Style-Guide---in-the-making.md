@@ -8,11 +8,23 @@ This is an area where we are capturing decisions made for the CCR interface to e
 * All colors will pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level
 
 Color Palette Hex Codes:
-- #2f5496 primary
-- #032C73 secondary
-- #2ea3f2 med-blue
-- #77beed active
-- #520bbd accent
+
+primary
+: #2f5496
+
+secondary
+: #032C73
+
+
+med-blue
+: #2ea3f2
+
+active
+: #77beed 
+
+accent
+: #520bbd 
+
 - #537b3d positive
 - #525252 dark-grey
 - #ad347c negative
