@@ -9,21 +9,13 @@ This is an area where we are capturing decisions made for the CCR interface to e
 
 Color Palette Hex Codes:
 
-primary
-: #2f5496
-
-secondary
-: #032C73
-
-
-med-blue
-: #2ea3f2
-
-active
-: #77beed 
-
-accent
-: #520bbd 
+| Class Name | Hex Code |
+| ---------- | -------- |
+| primary    | #2f5496  |
+| secondary  | #032C73  |
+| med-blue   | #2ea3f2  |
+| active     | #77beed  |
+| accent.    | #520bbd  |
 
 - #537b3d positive
 - #525252 dark-grey
