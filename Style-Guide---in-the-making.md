@@ -29,17 +29,17 @@ This is an area where we are capturing decisions made for the CCR interface to e
 
 Color Palette Accessibility Guide:
 
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#2f5496-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#032C73-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#2ea3f2-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#77beed-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#520bbd-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#537b3d-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#525252-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#ad347c-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#F3F4F7-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#ccd3e0-Guide.png)
-- ![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#C9E5F8-Guide.png)
+- ![2f5496-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#2f5496-Guide.png)
+- ![032C73-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#032C73-Guide.png)
+- ![2ea3f2-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#2ea3f2-Guide.png)
+- ![77beed-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#77beed-Guide.png)
+- ![520bbd-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#520bbd-Guide.png)
+- ![537b3d-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#537b3d-Guide.png)
+- ![525252-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#525252-Guide.png)
+- ![ad347c-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#ad347c-Guide.png)
+- ![F3F4F7-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#F3F4F7-Guide.png)
+- ![ccd3e0-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#ccd3e0-Guide.png)
+- ![C9E5F8-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#C9E5F8-Guide.png)
 
 ### Dropdown Menus
 ### Fonts
