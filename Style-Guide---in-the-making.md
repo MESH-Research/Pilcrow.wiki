@@ -29,7 +29,7 @@ This is an area where we are capturing decisions made for the CCR interface to e
 
 Color Palette Accessibility Guide:
 
-- ![2f5496-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#2f5496-Guide.png)
+- ![2f5496-Guide](https://github.com/MESH-Research/CCR/master/docs/wiki-images/#2f5496-Guide.png)
 - ![032C73-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#032C73-Guide.png)
 - ![2ea3f2-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#2ea3f2-Guide.png)
 - ![77beed-Guide.png](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/#77beed-Guide.png)
