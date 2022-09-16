@@ -29,16 +29,16 @@ This is an area where we are capturing decisions made for the CCR interface to e
 
 Color Palette Accessibility Guide:
 
-- ![2f5496-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%232f5496-Guide.png)
+- ![2f5496-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%232F5496-Guide.png)
 - ![032C73-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23032C73-Guide.png)
-- ![2ea3f2-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%232ea3f2-Guide.png)
-- ![77beed-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%2377beed-Guide.png)
-- ![520bbd-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23520bbd-Guide.png)
-- ![537b3d-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23537b3d-Guide.png)
+- ![2ea3f2-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%232EA3F2-Guide.png)
+- ![77beed-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%2377BEED-Guide.png)
+- ![520bbd-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23520BBD-Guide.png)
+- ![537b3d-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23537B3D-Guide.png)
 - ![525252-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23525252-Guide.png)
-- ![ad347c-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23ad347c-Guide.png)
+- ![ad347c-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23AD347C-Guide.png)
 - ![F3F4F7-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23F3F4F7-Guide.png)
-- ![ccd3e0-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23ccd3e0-Guide.png)
+- ![ccd3e0-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23CCD3E0-Guide.png)
 - ![C9E5F8-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/%23C9E5F8-Guide.png)
 
 ### Dropdown Menus
