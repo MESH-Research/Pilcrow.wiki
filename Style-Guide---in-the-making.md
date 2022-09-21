@@ -45,6 +45,9 @@ Color Palette Accessibility Guide:
 ### Fonts
 - Sans-Serif: Atkinson Hyperlegible 
 - Serif: Georgia
+#### Font Sizes
+- Regular text: 16px
+- Large text: 20px
 ### Search Fields
 ### User Lists
 * List items will have a thin border without any rounded corners.
