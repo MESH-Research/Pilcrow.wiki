@@ -154,7 +154,7 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 <https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM>
 
-### Collaborative Community Review Staging Website [3]
+### Staging Site for the Collaborative Community Review [3]
 
 <https://ccr.lndo.site>
 
