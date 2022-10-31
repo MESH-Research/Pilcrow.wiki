@@ -156,7 +156,7 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 ### Staging Site for the Collaborative Community Review [3]
 
-<https://ccr.lndo.site>
+<https://staging.ccrproject.dev>
 
 ### Style Guide Wiki Page [3]
 
