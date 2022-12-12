@@ -138,6 +138,10 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 <https://docs.google.com/document/d/1HWcSUzkx6xiiiYehVJ-Sc1UjUZpWJLYX_9xsQFH-WwM>
 
+### Release Site for Pilcrow [3]
+
+<https://release.ccrproject.dev>
+
 ### Sprint Planning [1]
 
 <https://docs.google.com/document/d/18glZbBlJKMRUuu9Xoxnl6YeCmdWazFxwk0iw_SaJoUc/>
@@ -154,7 +158,7 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 <https://docs.google.com/document/d/1UFs9CKCv23YPnZO5QVkeYR2bQaAzBjJpQ3hBERxd1cM>
 
-### Staging Site for the Collaborative Community Review [3]
+### Staging Site for Pilcrow [3]
 
 <https://staging.ccrproject.dev>
 
