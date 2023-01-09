@@ -4,7 +4,7 @@ This is a compiled list of hyperlinks to all documentation that relates to CCR a
 
 ## Adding a Link
 
-Before adding a link, check the existing list of links in the [**Links section**](https://github.com/MESH-Research/CCR/wiki/CCR-Links#links) of this Wiki document to see if the link you're intending to add is already present. 
+Before adding a link, check the existing list of links in the [**Links section**](https://github.com/MESH-Research/Pilcrow/wiki/Pilcrow-Links#links) of this Wiki document to see if the link you're intending to add is already present. 
 
 Adding a new link is as simple as editing this page (by clicking the Edit button in the upper-right of this page to visit [the Editing page](https://github.com/MESH-Research/Pilcrow/wiki/Pilcrow-Links/_edit)) and inserting text in the Links section below using the [**Link Template Format**](https://github.com/MESH-Research/Pilcrow/wiki/Pilcrow-Links#link-template-format). Be sure to insert a link among the other links alphabetically by Title. 
 
