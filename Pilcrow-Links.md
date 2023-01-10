@@ -1,4 +1,4 @@
-This is a compiled list of hyperlinks to all documentation that relates to CCR and its development.
+This is a compiled list of hyperlinks to all documentation that relates to Pilcrow and its development.
 
 ---
 
@@ -34,7 +34,7 @@ Any link title below with a number associated with it will denote the type of re
 
 ## Links
 
-### Allowance of Actions in CCR by Role [2]
+### Allowance of Actions in Pilcrow by Role [2]
 
 Created October 8th, 2021
 
@@ -42,7 +42,7 @@ Created October 8th, 2021
 
 ### Anticipated Content Export Workflows [3]
 
-A diagram created April 6th, 2021 detailing the expected export directions between CCR and other applications involved with the Michigan Digital Publishing Exchange (MDPx).
+A diagram created April 6th, 2021 detailing the expected export directions between Pilcrow and other applications involved with the Michigan Digital Publishing Exchange (MDPx).
 
 <https://drive.google.com/file/d/1JvNYVNUxmj14XneRlwzatoQz7ilFDePM/view>
 
@@ -62,38 +62,6 @@ Brainstorming done during the CCR development team's planning meeting on Oct. 16
 
 <https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU>
 
-### CCR Actions by Role [1]
-
-<https://docs.google.com/spreadsheets/d/1j6TUtNlN_nM6TNpZtCOMCU8i7HJ8dVJCUI4RfcUkQuc>
-
-### CCR-Definition of Done [2]
-
-<https://docs.google.com/document/d/1NKolAY8ZVYZ2mkL3C3vffiQubV5b3O0iHrNMWSQt9Dk/>
-
-### CCR Notifications Map
-
-Created June 7th, 2021
-
-<https://docs.google.com/spreadsheets/d/1TLwnFgY18195whgm-ylFc0Z5UCIG6adPNy5tJIOnbhc/edit#gid=0>
-
-### CCR Timeline January 2022 [2]
-
-Slideshow of expected feature releases between Summer 2021 and Spring 2022 for the meeting with the PPJ Editorial team in January 2022
-
-<https://docs.google.com/presentation/d/1ovMD-brPlmmUAq8T-ycsMOTpSnGNag6tAlfhB_7RGPo/edit#slide=id.p>
-
-### CCR Timeline March 1st, 2021 [2]
-
-Slideshow of expected feature releases between Fall 2020 and Spring 2022 for the meeting with the PPJ Editorial team on March 1st, 2021
-
-<https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.p>
-
-### Collaborative Community Review Documentation [3]
-
-Public documentation and user guide hosted on GitHub Pages built from the master branch
-
-<https://ccr.meshresearch.dev>
-
 ### Definition of Done [1]
 
 <https://docs.google.com/document/d/1TFzs5En00DrIDzGEZa-LoQ_Xb0DytXMP8cGddXYx8IQ>
@@ -108,7 +76,7 @@ Frameworks, tools, stack components and more that were considered and selected.
 
 <https://docs.google.com/document/d/1cg2sZubsEt0JGS3R6DlmM163wccZu7yQAYCtDBMxHAM/edit>
 
-### May 3rd, 2021 CCR / PPJ Editorial Team Slideshow [2]
+### May 3rd, 2021 Pilcrow / PPJ Editorial Team Slideshow [2]
 
 Accomplishments for the Spring 2021 release and planned work for the Fall 2021 release
 
@@ -123,6 +91,38 @@ A document created in June 2021 that details the planned exchanges of data betwe
 ### Notifications [1]
 
 <https://docs.google.com/document/d/1i6QhM09vSOmJBaT2T2sHlROPRysDoEqxZGhZE5XobEA/edit>
+
+### Pilcrow Actions by Role [1]
+
+<https://docs.google.com/spreadsheets/d/1j6TUtNlN_nM6TNpZtCOMCU8i7HJ8dVJCUI4RfcUkQuc>
+
+### Pilcrow-Definition of Done [2]
+
+<https://docs.google.com/document/d/1NKolAY8ZVYZ2mkL3C3vffiQubV5b3O0iHrNMWSQt9Dk/>
+
+### Pilcrow Notifications Map
+
+Created June 7th, 2021
+
+<https://docs.google.com/spreadsheets/d/1TLwnFgY18195whgm-ylFc0Z5UCIG6adPNy5tJIOnbhc/edit#gid=0>
+
+### Pilcrow Timeline January 2022 [2]
+
+Slideshow of expected feature releases between Summer 2021 and Spring 2022 for the meeting with the PPJ Editorial team in January 2022
+
+<https://docs.google.com/presentation/d/1ovMD-brPlmmUAq8T-ycsMOTpSnGNag6tAlfhB_7RGPo/edit#slide=id.p>
+
+### Pilcrow Timeline March 1st, 2021 [2]
+
+Slideshow of expected feature releases between Fall 2020 and Spring 2022 for the meeting with the PPJ Editorial team on March 1st, 2021
+
+<https://docs.google.com/presentation/d/1aVaGNOgriB36dYHfVFrkXRmEBG0m9Q_--ziISkhvd2M/edit#slide=id.p>
+
+### Pilcrow Documentation Site [3]
+
+Public documentation and user guide hosted on GitHub Pages built from the master branch
+
+<https://pilcrow.meshresearch.dev>
 
 ### Opinions [3]
 
@@ -180,7 +180,7 @@ A review of the criteria on the existing PPJ form for submissions. The criteria 
 
 <https://docs.google.com/document/d/125AKUqV7yRHl9PdPriK-v75S2QN4bkT9fAXqTid7fVM/edit>
 
-### Team Norms for CCR [1]
+### Team Norms for Pilcrow [1]
 
 <https://docs.google.com/document/d/1IWSLAN4jO81C8C8pCPU9af78RvL-LKrs6uaPx37ThgE>
 
@@ -197,4 +197,3 @@ A review of the criteria on the existing PPJ form for submissions. The criteria 
 A document started to capture the fields desired for a user profile and how they get updated and whether or not they are required.
 
 <https://docs.google.com/spreadsheets/d/1-20-K7TNzajTfhNBRCEX0JM48yLXzshyL5OkFiD4coo>
-
