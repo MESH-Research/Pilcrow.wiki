@@ -29,20 +29,20 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 
 Color Palette Accessibility Guide:
 
-![000000-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/000000-guide.svg)
-![032C73-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/032C73-guide.svg)
-![520BBD-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/520BBD-guide.svg)
-![525252-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/525252-guide.svg)
-![2F5496-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/2F5496-guide.svg)
-![537B3D-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/537B3D-guide.svg)
-![AD347C-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/AD347C-guide.svg)
-![2EA3F2-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/2EA3F2-guide.svg)
-![77BEED-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/77BEED-guide.svg)
-![CCD3E0-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/CCD3E0-guide.svg)
-![FAD980-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/FAD980-guide.svg)
-![C9E5F8-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/C9E5F8-guide.svg)
-![F3F4F7-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/F3F4F7-guide.svg)
-![FFFFFF-Guide](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/FFFFFF-guide.svg)
+![000000-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/000000-guide.svg)
+![032C73-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/032C73-guide.svg)
+![520BBD-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/520BBD-guide.svg)
+![525252-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/525252-guide.svg)
+![2F5496-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/2F5496-guide.svg)
+![537B3D-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/537B3D-guide.svg)
+![AD347C-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/AD347C-guide.svg)
+![2EA3F2-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/2EA3F2-guide.svg)
+![77BEED-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/77BEED-guide.svg)
+![CCD3E0-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/CCD3E0-guide.svg)
+![FAD980-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/FAD980-guide.svg)
+![C9E5F8-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/C9E5F8-guide.svg)
+![F3F4F7-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/F3F4F7-guide.svg)
+![FFFFFF-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/FFFFFF-guide.svg)
 
 ### Dropdown Menus
 ### Fonts
@@ -74,7 +74,7 @@ Color Palette Accessibility Guide:
 ```
 * Example user list component.
 
-![Example user list component](https://github.com/MESH-Research/CCR/blob/master/docs/wiki-images/user-list.png)
+![Example user list component](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/user-list.png)
 * Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
 
 * User information is positioned to the right in the list item.
