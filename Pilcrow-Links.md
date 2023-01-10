@@ -52,13 +52,13 @@ A diagram created April 6th, 2021 detailing the expected export directions betwe
 
 ### Authentication and Navigation Diagram [3]
 
-A diagram created in September 2020 of authentication flow and navigating between pages on CCR.
+A diagram created in September 2020 of authentication flow and navigating between pages on Pilcrow.
 
 <https://excalidraw.com/#json=5732863399952384,NXIBhcTyuq0uk1HiYBhlxw>
 
 ### Backlog Brainstorming [3]
 
-Brainstorming done during the CCR development team's planning meeting on Oct. 16, 2020. This can be used for the creation of future tickets.
+Brainstorming done during the Pilcrow development team's planning meeting on Oct. 16, 2020. This can be used for the creation of future tickets.
 
 <https://docs.google.com/document/d/12OMvv-zsRiQDYlmOGGsa0IrwyeXc99CrNvsHzekAExU>
 
@@ -126,9 +126,9 @@ Public documentation and user guide hosted on GitHub Pages built from the master
 
 ### Opinions [3]
 
-A page in this wiki that documents CCR's opinions driving the development of the application
+A page in this wiki that documents Pilcrow's opinions driving the development of the application
 
-<https://github.com/MESH-Research/CCR/wiki/An-Opinionated-Application>
+<https://github.com/MESH-Research/Pilcrow/wiki/An-Opinionated-Application>
 
 ### PPJ Editorial Meeting Rolling Notes [2]
 
@@ -140,7 +140,7 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 ### Release Site for Pilcrow [3]
 
-<https://release.ccrproject.dev>
+<https://release.pilcrow.dev/>
 
 ### Sprint Planning [1]
 
@@ -160,13 +160,12 @@ A page in this wiki that documents CCR's opinions driving the development of the
 
 ### Staging Site for Pilcrow [3]
 
-<https://staging.ccrproject.dev>
+<https://staging.pilcrow.dev>
 
 ### Style Guide Wiki Page [3]
 
-A page capturing decisions made about the editorial and interface standards to be used in CCR. 
-
-<https://github.com/MESH-Research/CCR/wiki/Style-Guide---in-the-making>
+A page capturing decisions made about the editorial and interface standards to be used in Pilcrow. 
+<https://github.com/MESH-Research/Pilcrow/wiki/Style-Guide---in-the-making>
 
 ### Submissions - July 6th, 2021 [1]
 
