@@ -27,7 +27,7 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 | white         | #ffffff  |
 | black         | #000000  |
 
-Color Palette Accessibility Guide:
+#### Color Palette Accessibility Guide
 
 ![000000-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/000000-guide.svg)
 ![032C73-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/032C73-guide.svg)
