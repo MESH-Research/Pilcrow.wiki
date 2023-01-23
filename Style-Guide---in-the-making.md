@@ -10,9 +10,9 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 
 #### Color Palette Hex Codes
 
-| Class Name    | Hex Code |
-| ------------- | -------- |
-| primary       | #2f5496  |
+| Class Name    | Hex Code   |
+| ------------- | --------   |
+| primary       | `#2f5496`  |
 | secondary     | #032C73  |
 | med-blue      | #2ea3f2  |
 | active        | #77beed  |
