@@ -27,7 +27,12 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 | white         | #ffffff  |
 | black         | #000000  |
 
-#### Color Palette Accessibility Guide
+#### Color Accessibility Charts
+
+- [Light Mode](https://contrast-grid.eightshapes.com/?version=1.1.0&background-colors=&foreground-colors=%23FFFFFF%0D%0A%23F3F4F7%0D%0A%23C9E5F8%0D%0A%23F8DB8B%0D%0A%23CCD3E0%0D%0A%23F2C037%0D%0A%2377BEED%0D%0A%23D39E0D%0D%0A%232EA3F2%0D%0A%23537B3D%0D%0A%23AD347C%0D%0A%232F5496%0D%0A%23520BBD%0D%0A%2323394E%0D%0A%23032C73%0D%0A%23000000&es-color-form__tile-size=compact&es-color-form__show-contrast=aaa&es-color-form__show-contrast=aa&es-color-form__show-contrast=aa18&es-color-form__show-contrast=dnp)
+- [Dark Mode](https://contrast-grid.eightshapes.com/?version=1.1.0&background-colors=&foreground-colors=%23FFFFFF%0D%0A%23F3F4F7%0D%0A%23C9E5F8%0D%0A%23F8DB8B%0D%0A%23CCD3E0%0D%0A%23D8C0FB%0D%0A%23F2C037%0D%0A%2377BEED%0D%0A%23E4A0C6%0D%0A%238FBC76%0D%0A%23D39E0D%0D%0A%239F65F6%0D%0A%23537FCA%0D%0A%23537B3D%0D%0A%23873EF4%0D%0A%23666666%0D%0A%23AD347C%0D%0A%2337586D%0D%0A%230E476C%0D%0A%233D3D3D%0D%0A%2323394E%0D%0A%2319294D%0D%0A%230F192E%0D%0A%2302173B%0D%0A%230A111F%0D%0A%23000000&es-color-form__tile-size=compact&es-color-form__show-contrast=aaa&es-color-form__show-contrast=aa&es-color-form__show-contrast=aa18&es-color-form__show-contrast=dnp)
+
+#### Light Mode Color Palette Accessibility Guide
 
 ![000000-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/000000-guide.svg)
 ![032C73-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/032C73-guide.svg)
