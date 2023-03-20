@@ -49,6 +49,10 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 ![F3F4F7-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/F3F4F7-guide.svg)
 ![FFFFFF-Guide](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/FFFFFF-guide.svg)
 
+#### Dark Mode Color Palette Accessibility Guide
+
+
+
 ### Dropdown Menus
 ### Fonts
 - Sans-Serif: Atkinson Hyperlegible 
