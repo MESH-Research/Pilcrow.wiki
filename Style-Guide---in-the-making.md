@@ -10,22 +10,23 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 
 #### Color Palette Hex Codes
 
-| Class Name    | Hex Code   |
-| ------------- | --------   |
-| primary       | `#2f5496`  |
-| secondary     | #032C73  |
-| med-blue      | #2ea3f2  |
-| active        | #77beed  |
-| accent        | #520bbd  |
-| positive      | #537b3d  |
-| dark-grey     | #525252  |
-| negative      | #ad347c  |
-| su-light-grey | #F3F4F7  |
-| light-grey    | #ccd3e0  |
-| blu-highlight | #C9E5F8  |
-| highlight     | #F8DB8B  |
-| white         | #ffffff  |
-| black         | #000000  |
+| Class Name    | Hex Code  |
+| ------------- | --------  |
+| primary       | `#2f5496` |
+| secondary     | `#032C73` |
+| med-blue      | `#2ea3f2` |
+| active        | `#77beed` |
+| accent        | `#520bbd` |
+| positive      | `#537b3d` |
+| dark-grey     | `#525252` |
+| negative      | `#ad347c` |
+| su-light-grey | `#F3F4F7` |
+| light-grey    | `#ccd3e0` |
+| blu-highlight | `#C9E5F8` |
+| highlight     | `#F8DB8B` |
+| white         | `#ffffff` |
+| black         | `#000000` |
+
 
 #### Color Accessibility Charts
 
