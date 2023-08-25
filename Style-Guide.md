@@ -19,11 +19,16 @@ Text in a button will not be all caps, because the screen reader will read out e
 
 - Regular text: 16px
 - Large text: 20px
+
 ### Search Fields
 
-### User Lists
+### Lists
 
-List items will have a thin border without any rounded corners.
+List items should have a thin border without any rounded corners.
+
+#### User Lists
+
+![Example user list component](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/user-list.png)
 
 Example code to generate a user list:
 
@@ -44,10 +49,6 @@ Example code to generate a user list:
   @actionClick="reference-to-function-name"
 />
 ```
-
-Example user list component:
-
-![Example user list component](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/user-list.png)
 
 * Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
 * User information is positioned to the right in the list item.
