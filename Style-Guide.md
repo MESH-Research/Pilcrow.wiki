@@ -30,6 +30,11 @@ List items should have a thin border without any rounded corners.
 
 ![Example user list component](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/user-list.png)
 
+
+* Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
+* User information is positioned to the right in the list item.
+* When the list contains icons they are positioned to the left in the list item.
+
 Example code to generate a user list:
 
 ```
@@ -49,11 +54,6 @@ Example code to generate a user list:
   @actionClick="reference-to-function-name"
 />
 ```
-
-* Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
-* User information is positioned to the right in the list item.
-* When the list contains icons they are positioned to the left in the list item.
-
 
 ### Tables
 
