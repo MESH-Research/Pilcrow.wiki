@@ -1,24 +1,32 @@
 # Style Guide
+
 This is an area where we are capturing decisions made for the Pilcrow interface to enable consistency of look and to save time from revisiting the same questions. It is being built as we go and is a work in progress. There may be another style guide created to act as a code repository for certain items, such as buttons.
 
 ## Interface Items
 
 ### Buttons
+
 * Text in a button will not be all caps, because the screen reader will read out each letter like an abbreviation. Instead, we'll use Title Case.
 
-
-
 ### Dropdown Menus
+
 ### Fonts
+
 - Sans-Serif: Atkinson Hyperlegible 
 - Serif: Georgia
+
 #### Font Sizes
+
 - Regular text: 16px
 - Large text: 20px
 ### Search Fields
+
 ### User Lists
-* List items will have a thin border without any rounded corners.
-* Example code to generate a user list:
+
+List items will have a thin border without any rounded corners.
+
+Example code to generate a user list:
+
 ```
 <user-list
   ref="reference-for-jest-attributes"
@@ -36,21 +44,25 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
   @actionClick="reference-to-function-name"
 />
 ```
-* Example user list component.
+
+Example user list component:
 
 ![Example user list component](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/user-list.png)
-* Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
 
+* Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
 * User information is positioned to the right in the list item.
 * When the list contains icons they are positioned to the left in the list item.
 
 
 ### Tables
-* There will be a thin line outlining all rows within a table
+
+There will be a thin line outlining all rows within a table.
+
 ## Terminology
 
 ## Color
-* All colors will pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level
+
+Any used color combinations should pass the [WebAim Color Contrast Checker](https://webaim.org/resources/contrastchecker/) at AA level.
 
 #### Color Palette Hex Codes
 
