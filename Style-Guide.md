@@ -24,16 +24,33 @@ Text in a button will not be all caps, because the screen reader will read out e
 
 ### Lists
 
-List items should have a thin border without any rounded corners.
+<img alt="Screenshot of a list in light mode featuring three items with separators between them. Each item has a title and paragraph-length description. There are no borders." width=375 src="https://github.com/MESH-Research/Pilcrow/assets/2668987/09a0f5cb-caa3-41e5-a05c-3fb590ff9931" />
+
+Lists should have no borders. They can use separators. 
+
+Example code to make a list: 
+
+```
+<q-list
+  class="full-width"
+  separator
+  data-cy="my_list"
+>
+  <q-item-section>
+    <q-item-label>
+      Item Name
+    </q-item-label>
+  </q-item-section>
+</q-list>
+```
+
+See [Quasar documentation](https://quasar.dev/vue-components/list-and-list-items#qlist-api) for more info. 
 
 #### User Lists
 
-![Example user list component](https://github.com/MESH-Research/Pilcrow/blob/master/docs/wiki-images/user-list.png)
+<img alt="Screenshot of a user list in light mode featuring three items. Each item has an avatar, name, and byline. There are no borders or separators." width=375 src="https://github.com/MESH-Research/Pilcrow/assets/2668987/1543aa64-02cb-40a7-9456-cea25899fdaa" />
 
-
-* Border color used for the user list: `rgba(0, 0, 0, 0.12)`.
-* User information is positioned to the right in the list item.
-* When the list contains icons they are positioned to the left in the list item.
+User lists should not use borders or separators. Avatars within user list items should appear on the left-side of the item and the text content should appear to the right of the avatars. 
 
 Example code to generate a user list:
 
