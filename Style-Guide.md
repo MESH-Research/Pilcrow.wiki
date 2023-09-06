@@ -84,22 +84,36 @@ Any used color combinations should pass the [WebAim Color Contrast Checker](http
 
 #### Color Palette Hex Codes
 
-| Class Name    | Hex Code  |
-| ------------- | --------  |
-| primary       | `#2f5496` |
-| secondary     | `#032C73` |
-| med-blue      | `#2ea3f2` |
-| active        | `#77beed` |
-| accent        | `#520bbd` |
-| positive      | `#537b3d` |
-| dark-grey     | `#525252` |
-| negative      | `#ad347c` |
-| su-light-grey | `#F3F4F7` |
-| light-grey    | `#ccd3e0` |
-| blu-highlight | `#C9E5F8` |
-| highlight     | `#F8DB8B` |
-| white         | `#ffffff` |
-| black         | `#000000` |
+| Class Name         | Hex Code  |
+| ------------------ | --------  |
+| primary            | `#2f5496` |
+| secondary          | `#032C73` |
+| active             | `#77beed` |
+| med-blue           | `#2ea3f2` |
+| accent             | `#520bbd` |
+| positive           | `#537b3d` |
+| negative           | `#ad347c` |
+| highlight          | `#F8DB8B` |
+| blu-highlight      | `#C9E5F8` |
+| xlight-grey        | `#F3F4F7` |
+| light-grey         | `#ccd3e0` |
+| dark-grey          | `#F2C037` |
+| warning            | `#23394E` |
+| dark-warning       | `#D39E0D` |
+| dark               | `#0A111F` |
+| dark-primary       | `#537FCA` |
+| dark-secondary     | `#537FCA` |
+| accent-dark        | `#873EF4` |
+| dark-accent-text   | `#9F65F6` |
+| accent-link        | `#D8C0FB` |
+| dark-1             | `#0F192E` |
+| dark-2             | `#19294D` |
+| dark-3             | `#0E476C` |
+| dark-4             | `#37586D` |
+| dark-5             | `#3D3D3D` |
+| dark-6             | `#666666` |
+| white              | `#ffffff` |
+| black              | `#000000` |
 
 
 #### Color Accessibility Charts
