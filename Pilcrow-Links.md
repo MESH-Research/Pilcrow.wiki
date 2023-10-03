@@ -165,7 +165,7 @@ A page in this wiki that documents Pilcrow's opinions driving the development of
 ### Style Guide Wiki Page [3]
 
 A page capturing decisions made about the editorial and interface standards to be used in Pilcrow. 
-<https://github.com/MESH-Research/Pilcrow/wiki/Style-Guide---in-the-making>
+<https://github.com/MESH-Research/Pilcrow/wiki/Style-Guide>
 
 ### Submissions - July 6th, 2021 [1]
 
