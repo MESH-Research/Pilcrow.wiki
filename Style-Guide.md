@@ -84,10 +84,10 @@ Any used color combinations should pass the [WebAim Color Contrast Checker](http
 
 #### Color Palette Hex Codes
 
-| Class Name         | Hex Code  |
-| ------------------ | --------  |
-| primary            | `#2f5496` |
-| secondary          | `#032C73` |
+| Class Name         | Hex Code  | Sample |
+| ------------------ | --------  | ------ |
+| primary            | `#2f5496` | ![color-chip-24px-primary](https://github.com/MESH-Research/Pilcrow/assets/2668987/a7801715-95f1-4f52-99d8-40302b64fce5) |
+| secondary          | `#032C73` |  | 
 | active             | `#77beed` |
 | med-blue           | `#2ea3f2` |
 | accent             | `#520bbd` |
