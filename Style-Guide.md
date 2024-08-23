@@ -6,7 +6,7 @@ This is an area where we are capturing decisions made for the Pilcrow interface 
 
 ### Buttons
 
-Text in a button will not be all caps, because the screen reader will read out each letter like an abbreviation. Instead, we'll use Title Case.
+Text in a button will not be all caps, because screen readers will likely read out each letter like an abbreviation. Instead, Title Case is preferred.
 
 ### Dropdown Menus
 
