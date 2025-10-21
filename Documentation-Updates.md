@@ -1,4 +1,4 @@
-If the URL to Pilcrow's documentation site should ever change, it will need to be updated in the following places:
+The current URL of the documentation site for Pilcrow is <https://latest.docs.pilcrow.dev>
 
 ## Places with Documentation Site Links
 
