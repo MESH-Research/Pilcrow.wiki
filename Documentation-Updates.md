@@ -11,7 +11,7 @@ The current URL of the documentation site for Pilcrow is <https://latest.docs.pi
     * This link is in the sidebar
 
 #### Pilcrow Application
-* [Pilcrow Home page](https://github.com/MESH-Research/Pilcrow/blob/master/client/src/pages/IndexPage.vue)
+* [Pilcrow Index or Home page](https://github.com/MESH-Research/Pilcrow/blob/master/client/src/pages/IndexPage.vue)
 * [Pilcrow Dashboard page](https://github.com/MESH-Research/Pilcrow/blob/master/client/src/pages/DashboardPage.vue)
 * [README.md](https://github.com/MESH-Research/Pilcrow/blob/master/README.md)
 * [CONTRIBUTING](https://github.com/MESH-Research/Pilcrow/blob/master/.github/CONTRIBUTING.md)
