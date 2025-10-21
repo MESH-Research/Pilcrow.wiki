@@ -128,7 +128,7 @@ Slideshow of expected feature releases between Fall 2020 and Spring 2022 for the
 
 Public documentation and user guide hosted on GitHub Pages built from the master branch
 
-<https://pilcrow.meshresearch.dev>
+<https://latest.docs.pilcrow.dev/>
 
 ### Opinions [3]
 
